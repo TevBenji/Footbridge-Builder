@@ -35,7 +35,7 @@ Pick a **Design** in the panel or leave it on Auto. Crossing reach, extra cleara
 - Rail and water are for later.
 - Early release: expect rough edges and tell me what you find.
 
-Built for game version **1.6.***.
+Built for game version **1.7.***.
 
 ### Found a bug?
 
@@ -60,9 +60,9 @@ Inspired by kianzarrin's Automatic Pedestrian Bridge Builder for the first game.
 	<Screenshot Value="Properties/Screenshots/05.png" />
 	<Screenshot Value="Properties/Screenshots/06.png" />
 	<Tag Value="Code Mod" />
-	<ModVersion Value="0.4.1" />
-	<GameVersion Value="1.6.*" />
-	<ChangeLog Value="- Fixes a crash on Build: if a road the bridge changes was rebuilt while the bridge waited on screen, the game crashed applying it. The tool now plans the bridge again and asks you to press Build again.&#10;- The same check before the street crossings are removed: they are made again from the roads as they are now." />
+	<ModVersion Value="0.4.2" />
+	<GameVersion Value="1.7.*" />
+	<ChangeLog Value="- Updated for game version 1.7. Checked in 1.7: bridges plan and build as before, pinning and building from the panel included." />
 	<!--The forum thread whose replies show as the Discussion on the mod page-->
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/mod-footbridge-builder-one-click-pedestrian-bridges-discussion-feedback.1948815/" />
 	<ExternalLink Type="github" Url="https://github.com/TevBenji/Footbridge-Builder" />
